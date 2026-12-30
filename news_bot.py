@@ -8,6 +8,8 @@ RSS_FEEDS = {
     "디일렉 - 반도체": "https://www.thelec.kr/rss/S1N2.xml",
     "디일렉 - 소재장비": "https://www.thelec.kr/rss/S1N3.xml",
     "Semiconductor Engineering": "https://semiengineering.com/feed/",
+    "전자신문 - 전자/부품": "https://rss.etnews.com/06.xml",
+    "EE Times": "https://www.eetimes.com/feed/",
 }
 
 # 2. 텔레그램 설정 (로컬 테스트용으로 직접 입력해 보기)
